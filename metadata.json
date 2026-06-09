@@ -1,0 +1,6 @@
+{
+  "name": "投資達人小芯芯 每日新聞",
+  "description": "Daily RTHK news for investment expert Xiao Xinxin",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
